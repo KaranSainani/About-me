@@ -13,3 +13,8 @@ Technology stack
 | **Frameworks** | ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) |
 | **IA** | ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white) |
 | **Databases** | ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Pocketbase](https://img.shields.io/badge/Pocketbase-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black) ![Microsoft Access](https://img.shields.io/badge/Microsoft_Access-%23A4373A.svg?style=for-the-badge&logo=microsoft-access&logoColor=white) |
+| **Systems Modeling** | ![UML](https://img.shields.io/badge/UML-000000?style=for-the-badge&logo=uml&logoColor=white) ![Use Case Diagrams](https://img.shields.io/badge/Use_Case_Diagrams-444444?style=for-the-badge&logo=diagrams.net&logoColor=white) ![Entity Relationship](https://img.shields.io/badge/ER_Diagrams-FF5722?style=for-the-badge&logo=databricks&logoColor=white) |
+
+
+
+
